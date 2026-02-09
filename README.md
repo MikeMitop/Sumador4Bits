@@ -337,22 +337,26 @@ Etapa Bit 1 (LSB=0): A=0, B_proc=1, Cin=1 --> S=0, Cout=1
 Etapa Bit 2 (LSB=0): A=1, B_proc=0, Cin=1 --> S=0, Cout=1
 Etapa Bit 3 (LSB=0): A=0, B_proc=0, Cin=1 --> S=1, Cout=0
 Resultado SUMA  (A + B): [1, 0, 0, 0] (Cout final: 0)
+``` 
 
-```
+
 
 ## Pasos de Ejecución:
 
 
-1. Asegúrese de tener Python 3 instalado.
+**1. Asegúrese de tener Python 3 instalado.**
+
    ```bash
    python --version
+```
 
+**2. Ingrese a la ruta del proyecto**
 
-Ingrese a la ruta del proyecto
+```bash
+cd ruta/al/proyecto
+```
 
-**cd ruta/al/proyecto**
-
-**Ejecute el archivo de pruebas:**
+**3. Ejecute el archivo de pruebas:**
 
 ```bash
 python test.py
@@ -363,9 +367,9 @@ python test.py
 
 ```text
 .
-├── README.md
-├── sumador4bits.py
-└── test.py
+├── README.md  <- Documentación del Taller
+├── sumador4bits.py <- Archivo con la implementación
+└── test.py <- Archivo con las pruebas para el usuario
 
 ```
 
